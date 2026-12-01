@@ -12,7 +12,7 @@
 
 ## Запуск
 ```powershell
-dotnet run --project Lab02_CSharpBasics
+dotnet run
 ```
 
 ## Результат виконання
